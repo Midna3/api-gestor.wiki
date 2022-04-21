@@ -27,6 +27,43 @@ Os casos de uso dessa subseção são relacionadas com o acesso ao sistema pelos
 
 
 #### <a name="UC001"></a> [UC001] Acesso ao Sistema
+**Ator**: Usuário
+
+**Pré-condições**: (1) Devem existir dados disponíveis no sistema; (2) O sistema ainda não foi acessado através de um identificador.
+
+**Pós-condições**: Acesso ao sistema garantido com a escola escolhida.
+
+**Requisitos atendidos**: H001, H013—H016.
+
+**Fluxo Principal**
+1. O usuário acessa a tela de acesso do sistema. **[FA05]**
+2. [[UC002] Tela de Acesso: Nacional](#UC002); **[FA01] [FA02] [FA05]**
+3. O usuário insere uma identificação da escola (Código INEP ou Nome) e tenta acessar o sistema; **[FA05] [FE01] [FE02] [FE03]**
+4. O sistema abre o painel de dados sobre a escola;
+
+**Fluxos Alternativos**
+* [FA01] Exibir dados Regionais e voltar para os Nacionais
+  1. O usuário seleciona uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
+  2. [[UC003] Tela de Acesso: Regional](#UC003);
+  3. O usuário desmarca a região selecionada;
+  4. O sistema retorna ao passo 2. do Fluxo Principal;
+* [FA02] Exibir dados Regionais
+  1. O usuário seleciona uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
+  2. [[UC003] Tela de Acesso: Regional](#UC003);
+  3. O sistema retorna ao passo 3. do Fluxo Principal;
+* [FA03] Exibir dados Estaduais e voltar para os Nacionais
+  1. O usuário seleciona um estado (uma das 27 UFs);
+  2. [[UC004] Tela de Acesso: Estadual](#UC004);
+  3. O usuário desmarca o estado selecionada;
+  4. O sistema retorna ao passo 2. do Fluxo Principal;
+* [FA04] Exibir dados Estaduais
+  1. O usuário seleciona um estado (uma das 27 UFs);
+  2. [[UC004] Tela de Acesso: Estadual](#UC004);
+  3. O sistema retorna ao passo 3. do Fluxo Principal;
+* [FA05] Fechar a aplicação
+  1. O usuário fecha a página da aplicação;
+  2. O sistema limpa/descarta as informações inseridas pelo usuário;
+
 
 #### <a name="UC002"></a> [UC002] Tela de Acesso: Nacional
 
