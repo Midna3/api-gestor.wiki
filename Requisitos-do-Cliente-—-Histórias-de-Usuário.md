@@ -26,7 +26,7 @@ Sumário:
 
 ## Histórias de Usuário
 
-Histórias de usuário são formas de descrever requisitos do sistema através da participação ativa do cliente, utilizando frases que descrevem uma funcionalidade que um determinado _ator_ deseja que o sistema possua. Toda história é identificada com o prefixo **H** seguido por um identificador númerico.
+Histórias de usuário são formas de descrever requisitos do sistema através da participação ativa do cliente, utilizando frases que descrevem uma funcionalidade que um determinado _ator_ deseja que o sistema possua. Toda história é identificada com o prefixo **H** seguido por um identificador numérico.
 
 As histórias nessa página seguem o seguinte template: "Como um **_\<ator do sistema/papel do usuário\>_**, eu gostaria de **_\<fazer algo no sistema\>_**, para **_\<gerar algum valor\>_**."
 
