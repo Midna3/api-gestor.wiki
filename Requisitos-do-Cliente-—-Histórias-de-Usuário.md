@@ -1,4 +1,4 @@
-# Requisitos do Cliente — Histórias de Usuário
+# Requisitos do Cliente: Histórias de Usuário
 
 Sumário:
 
