@@ -37,6 +37,11 @@ As histórias nessa página seguem o seguinte template: "Como um **_\<ator do si
 As histórias dessa subseção são relacionadas com o acesso ao sistema pelos usuários.
 
 #### <a name="H001"></a> [H001] Acesso ao Sistema
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de acessar o sistema usando a identificação da minha escola (_Código INEP_ e/ou outros), para acessar os dados relativos à minha instituição de ensino.
+
+**Explicação**: _o objetivo desse requisito é permitir que um gestor tenha acesso aos dados específicos da sua escola._
 
 #### <a name="H013"></a> [H013] Tela de Acesso
 
