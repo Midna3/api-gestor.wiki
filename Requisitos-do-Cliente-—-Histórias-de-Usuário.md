@@ -8,17 +8,17 @@ Sumário:
 4. [Tela de Acesso: Regional](#H015)
 5. [Tela de Acesso: Estadual](#H016)
 6. [Painel de Dados](#H002)
-7. [Painel de Dados — Ideb](#H003)
-8. [Painel de Dados — Matrículas](#H004)
-9. [Painel de Dados — Docentes](#H005)
-10. [Painel de Dados — Complexidade da Gestão](#H006)
-11. [Painel de Dados — Esforço Docente](#H007)
-12. [Painel de Dados — Adequação da Formação Docente](#H008)
+7. [Painel de Dados: Ideb](#H003)
+8. [Painel de Dados: Matrículas](#H004)
+9. [Painel de Dados: Docentes](#H005)
+10. [Painel de Dados: Complexidade da Gestão](#H006)
+11. [Painel de Dados: Esforço Docente](#H007)
+12. [Painel de Dados: Adequação da Formação Docente](#H008)
 13. [Comparação Ideb](#H009)
-14. [Comparação Ideb — Nacional](#H010)
-15. [Comparação Ideb — Regional](#H011)
-16. [Comparação Ideb — Estadual](#H017)
-17. [Comparação Ideb — Escolar](#H012)
+14. [Comparação Ideb: Nacional](#H010)
+15. [Comparação Ideb: Regional](#H011)
+16. [Comparação Ideb: Estadual](#H017)
+17. [Comparação Ideb: Escolar](#H012)
 
 
 
@@ -54,17 +54,17 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 #### <a name="H002"></a> [H002] Painel de Dados
 
-#### <a name="H003"></a> [H003] Painel de Dados — Ideb
+#### <a name="H003"></a> [H003] Painel de Dados: Ideb
 
-#### <a name="H004"></a> [H004] Painel de Dados — Matrículas
+#### <a name="H004"></a> [H004] Painel de Dados: Matrículas
 
-#### <a name="H005"></a> [H005] Painel de Dados — Docentes
+#### <a name="H005"></a> [H005] Painel de Dados: Docentes
 
-#### <a name="H006"></a> [H006] Painel de Dados — Complexidade da Gestão
+#### <a name="H006"></a> [H006] Painel de Dados: Complexidade da Gestão
 
-#### <a name="H007"></a> [H007] Painel de Dados — Esforço Docente
+#### <a name="H007"></a> [H007] Painel de Dados: Esforço Docente
 
-#### <a name="H008"></a> [H008] Painel de Dados — Adequação da Formação Docente
+#### <a name="H008"></a> [H008] Painel de Dados: Adequação da Formação Docente
 
 ***
 
@@ -74,13 +74,13 @@ As histórias dessa subseção são relacionadas com as funcionalidades de compa
 
 #### <a name="H009"></a> [H009] Comparação Ideb
 
-#### <a name="H010"></a> [H010] Comparação Ideb — Nacional
+#### <a name="H010"></a> [H010] Comparação Ideb: Nacional
 
-#### <a name="H011"></a> [H011] Comparação Ideb — Regional
+#### <a name="H011"></a> [H011] Comparação Ideb: Regional
 
-#### <a name="H017"></a> [H017] Comparação Ideb — Estadual
+#### <a name="H017"></a> [H017] Comparação Ideb: Estadual
 
-#### <a name="H012"></a> [H012] Comparação Ideb — Escolar
+#### <a name="H012"></a> [H012] Comparação Ideb: Escolar
 
 ***
 
