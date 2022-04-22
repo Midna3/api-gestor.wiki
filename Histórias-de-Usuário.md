@@ -78,6 +78,11 @@ As histórias dessa subseção são relacionadas com o acesso ao sistema pelos u
 As histórias dessa subseção são relacionadas com o Painel Inicial após o acesso ao sistema.
 
 #### <a name="H002"></a> [H002] Painel de Dados
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de acessar um painel com os dados mais recentes sobre minha escola, para escolher quais desses dados merecem uma maior atenção.
+
+**Explicação**: _o objetivo desse requisito é permitir que o gestor tenha uma visão geral do funcionamento de sua escola logo após acessar o sistema._
 
 #### <a name="H003"></a> [H003] Painel de Dados: Ideb
 
