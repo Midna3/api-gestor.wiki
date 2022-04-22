@@ -86,7 +86,19 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 #### <a name="H003"></a> [H003] Painel de Dados: Ideb
 
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ver o Ideb da minha escola no último ano (Anos Iniciais e Anos Finais), para compreender a aprendizagem dos alunos.
+
+**Explicação**: _esse requisitos define um dos dados que deve ser exibido no painel de dados._
+
 #### <a name="H004"></a> [H004] Painel de Dados: Matrículas
+
+**Prioridade**: _Importante_
+
+> Como **gestor**, eu gostaria de ver a quantidade de matrículas na minha escola no último ano.
+
+**Explicação**: _esse requisito define um dos dados que deve ser exibido no painel de dados._
 
 #### <a name="H005"></a> [H005] Painel de Dados: Docentes
 
