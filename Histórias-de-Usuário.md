@@ -102,6 +102,12 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 #### <a name="H005"></a> [H005] Painel de Dados: Docentes
 
+**Prioridade**: _Importante_
+
+> Como **gestor**, eu gostaria de ver a quantidade de docentes da minha escola no último.
+
+**Explicação**: _esse requisitos define um dos dados que deve ser exibido no painel de dados._
+
 #### <a name="H006"></a> [H006] Painel de Dados: Complexidade da Gestão
 
 #### <a name="H007"></a> [H007] Painel de Dados: Esforço Docente
