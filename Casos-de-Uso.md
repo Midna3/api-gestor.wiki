@@ -158,6 +158,29 @@ N/A
 Os casos de uso dessa subseção são relacionadas com o Painel de Dados.
 
 #### <a name="UC005"></a> [UC005] Painel de Dados
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou o sistema com uma escola presente (cadastrada/disponível) no sistema; O usuário acessou a tela do painel de dados.
+
+**Pós-condições**: Um painel de dados é exibido com informações sobre a escola acessada.
+
+**Requisitos atendidos**: H002—H008.
+
+**Fluxo Principal**
+1. O sistema carrega o painel de dados;
+2. O sistema exibe o Ideb dos dois segmentos (se disponíveis) para essa escola no ano mais recente;
+3. O sistema exibe a quantidade de matrículas para esse escola no ano mais recente;
+4. O sistema exibe a quantidade de docentes para esse escola no ano mais recente;
+5. O sistema exibe a complexidade da gestão dessa escola no ano mais recente;
+6. O sistema exibe o esforço docente dessa escola no ano mais recente;
+7. O sistema exibe a adequação da formação docente dessa escola no ano mais recente;
+
+
+**Fluxos Alternativos**
+N/A
+
+**Fluxos de Exceção**
+N/A
 
 ***
 
