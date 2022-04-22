@@ -64,6 +64,16 @@ Os casos de uso dessa subseção são relacionadas com o acesso ao sistema pelos
   1. O usuário fecha a página da aplicação;
   2. O sistema limpa/descarta as informações inseridas pelo usuário;
 
+**Fluxos de Exceção**
+* [FE01] Código INEP Inválido
+  1. O sistema informa ao usuário que o código INEP é inválido (um código válido possui 8 caracteres numéricos);
+  2. O sistema retorna ao passo 1. do Fluxo Principal;
+* [FE02] Escola não Encontrada
+  1. O sistema informa que não foi possível encontrar uma escola com essa identificação;
+  2. O sistema retorna ao passo 1. do Fluxo Principal;
+* [FE03] Escola não abrange o Ensino Fundamental
+  1. O sistema informa que não é possível exibir escolas que não abrangem o ensino fundamental;
+  2. O sistema retorna ao passo 1. do Fluxo Principal;
 
 #### <a name="UC002"></a> [UC002] Tela de Acesso: Nacional
 **Ator**: Usuário
