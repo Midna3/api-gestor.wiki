@@ -66,6 +66,27 @@ Os casos de uso dessa subseção são relacionadas com o acesso ao sistema pelos
 
 
 #### <a name="UC002"></a> [UC002] Tela de Acesso: Nacional
+**Ator**: Usuário
+
+**Pré-condições**: (1) O usuário acessa a tela de acesso; (2) Devem existir dados da educação brasileira disponíveis no sistema.
+
+**Pós-condições**: O sistema exibe dados gerais da educação brasileira a nível nacional.
+
+**Requisitos atendidos**: H014.
+
+**Fluxo Principal**
+1. O sistema exibe a média do Ideb para os diferentes segmentos do _Ensino Fundamental_ a nível nacional;
+2. O sistema exibe o _esforço docente médio_ a nível nacional;
+3. O sistema exibe a _regularidade docente média_ a nível nacional;
+4. O sistema exibe a _distorção idade série média_ a nível nacional;
+5. O sistema exibe a _complexidade de gestão escolar média_ a nível nacional;
+6. O sistema exibe a _adequação de formação docente média_ a nível nacional;
+
+**Fluxos Alternativos**
+N/A
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC003"></a> [UC003] Tela de Acesso: Regional
 
