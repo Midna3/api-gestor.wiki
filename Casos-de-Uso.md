@@ -200,4 +200,4 @@ Os casos de uso dessa subseção são relacionadas com a comparação do Ideb.
 
 ***
 
-_Essa página foi revisada pela última vez em 21/04/2022._
+_Essa página foi revisada pela última vez em 22/04/2022._
