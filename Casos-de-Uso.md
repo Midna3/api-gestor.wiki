@@ -189,6 +189,38 @@ N/A
 Os casos de uso dessa subseção são relacionadas com a comparação do Ideb.
 
 #### <a name="UC006"></a> [UC006] Painel de Comparação
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou uma escola presente (cadastrada) no sistema; O usuário acessa a tela de comparações.
+
+**Pós-condições**: Um painel comparativo é exibido com o Ideb da escola escolhida pelo usuário e o(s) Ideb(s) para o nível de comparação escolhido.
+
+**Requisitos atendidos**: H009—H012, H017.
+
+**Fluxo Principal**
+1. O usuário acessa a tela de comparações;
+2. O usuário seleciona um nível de comparação (nacional, regional, estadual ou escolar);
+3. O sistema exibe um painel de comparações para esse nível; [FA01] [FA02] [FA03] [FA04] [FA05]
+
+**Fluxos Alternativos**
+* [FA01] Comparação Nacional
+  1. Se o usuário selecionou o nível nacional, [Painel de Comparação: Nacional](#UC007);
+
+* [FA02] Comparação Regional
+  1. Se o usuário selecionou o nível regional, [Painel de Comparação: Regional](#UC008);
+
+* [FA03] Comparação Estadual
+  1. Se o usuário selecionou o nível estadual, [Painel de Comparação: Estadual](#UC010);
+
+* [FA04] Comparação Escolar
+  1. Se o usuário selecionou o nível escolar, [Painel de Comparação: Escolar](#UC009);
+
+* [FA05] Comparação Escolar
+  1. O usuário seleciona um outro nível de comparação;
+  2. O sistema retorna ao passo 3. do Fluxo Principal;
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC007"></a> [UC007] Painel de Comparação: Nacional
 
