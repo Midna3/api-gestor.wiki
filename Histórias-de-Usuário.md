@@ -65,6 +65,11 @@ As histórias dessa subseção são relacionadas com o acesso ao sistema pelos u
 **Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira no nível das 5 regiões._
 
 #### <a name="H016"></a> [H016] Tela de Acesso: Estadual
+**Prioridade**: _Desejável_
+
+> Como **gestor**, eu gostaria de ver dados gerais sobre a educação brasileira a nível estadual ao acessar o sistema.
+
+**Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira no âmbito estadual._
 
 ***
 
