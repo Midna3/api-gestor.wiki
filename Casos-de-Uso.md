@@ -99,6 +99,30 @@ N/A
 N/A
 
 #### <a name="UC003"></a> [UC003] Tela de Acesso: Regional
+**Ator**: Usuário
+
+**Pré-condições**: (1) O usuário seleciona uma região; (2) Devem existir dados para essa região no sistema.
+
+**Pós-condições**: O sistema exibe dados gerais da educação brasileira para essa região.
+
+**Requisitos atendidos**: H015.
+
+**Fluxo Principal**
+1. O usuário selecionou uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
+2. O sistema exibe a média do Ideb para os diferentes segmentos do Ensino Fundamental para essa região;
+3. O sistema exibe o esforço docente médio para essa região;
+4. O sistema exibe a regularidade docente média para essa região;
+5. O sistema exibe a distorção idade série média para essa região;
+6. O sistema exibe a complexidade de gestão escolar  para essa região;
+7. O sistema exibe a adequação de formação docente para essa região; [FA01]
+
+**Fluxos Alternativos**
+* [FA01] Selecionar outra região
+  1. O usuário seleciona uma nova região;
+  2. O sistema retorna ao passo 2. do Fluxo Principal;
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC004"></a> [UC004] Tela de Acesso: Estadual
 
