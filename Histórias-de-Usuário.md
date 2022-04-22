@@ -114,4 +114,4 @@ As histórias dessa subseção são relacionadas com as funcionalidades de compa
 
 ***
 
-_Essa página foi revisada pela última vez em 21/04/2022._
+_Essa página foi revisada pela última vez em 22/04/2022._
