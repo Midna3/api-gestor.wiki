@@ -110,6 +110,12 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 #### <a name="H006"></a> [H006] Painel de Dados: Complexidade da Gestão
 
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ver a complexidade da gestão da minha escola.
+
+**Explicação**: _esse requisitos define um dos dados que deve ser exibido no painel de dados._
+
 #### <a name="H007"></a> [H007] Painel de Dados: Esforço Docente
 
 #### <a name="H008"></a> [H008] Painel de Dados: Adequação da Formação Docente
