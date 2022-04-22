@@ -51,6 +51,11 @@ As histórias dessa subseção são relacionadas com o acesso ao sistema pelos u
 **Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira de forma mais geral._
 
 #### <a name="H014"></a> [H014] Tela de Acesso: Nacional
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ver dados gerais sobre a educação brasileira a nível nacional ao acessar o sistema.
+
+**Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira no âmbito nacional._
 
 #### <a name="H015"></a> [H015] Tela de Acesso: Regional
 
