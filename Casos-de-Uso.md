@@ -125,6 +125,31 @@ N/A
 N/A
 
 #### <a name="UC004"></a> [UC004] Tela de Acesso: Estadual
+**Ator**: Usuário
+
+**Pré-condições**: (1) O usuário seleciona um estado; (2) Devem existir dados para esse estado no sistema.
+
+**Pós-condições**: O sistema exibe dados gerais da educação brasileira para esse estado.
+
+**Requisitos atendidos**: H016.
+
+**Fluxo Principal**
+1. O usuário selecionou um estado (uma das 27 UFs);
+2. O sistema exibe a média do Ideb para os diferentes segmentos do Ensino Fundamental para esse estado;
+3. O sistema exibe o esforço docente médio para esse estado;
+4. O sistema exibe a regularidade docente média para esse estado;
+5. O sistema exibe a distorção idade série média para esse estado;
+6. O sistema exibe a complexidade de gestão escolar  para esse estado;
+7. O sistema exibe a adequação de formação docente para esse estado; [FA01]
+
+
+**Fluxos Alternativos**
+* [FA01] Selecionar outro estado
+  1. O usuário seleciona um novo estado;
+  2. O sistema retorna ao passo 2. do Fluxo Principal;
+
+**Fluxos de Exceção**
+N/A
 
 ***
 
