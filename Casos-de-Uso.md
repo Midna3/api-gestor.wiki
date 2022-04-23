@@ -251,6 +251,30 @@ N/A
 N/A
 
 #### <a name="UC010"></a> [UC010] Painel de Comparação: Estadual
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou o painel de comparação a nível estadual.
+
+**Pós-condições**: O sistema exibe um comparativo do Ideb considerando o estado selecionado.
+**Requisitos atendidos**: H017.
+
+**Fluxo Principal**
+1. O usuário seleciona um estado (uma das 27 UFs);
+2. O sistema exibe a média do Ideb dos Anos Finais para esse estado no ano mais recente;
+3. O sistema exibe a média do Ideb dos Anos Iniciais para esse estado no ano mais recente;
+4. O sistema exibe o Ideb dos Anos Finais da escola escolhida para o ano mais recente;
+5. O sistema exibe o Ideb dos Anos Iniciais da escola escolhida para o ano mais recente;
+6. O sistema calcula e exibe a diferença entre a média estadual e o Ideb da escola para ambos segmentos; **[FA01]**
+
+
+
+**Fluxos Alternativos**
+* [FA01] Selecionar outro estado
+  1. O usuário seleciona um novo estado;
+  2. O sistema retorna ao passo 2. do Fluxo Principal;
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC009"></a> [UC009] Painel de Comparação: Escolar
 
