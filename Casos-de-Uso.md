@@ -225,6 +225,30 @@ N/A
 #### <a name="UC007"></a> [UC007] Painel de Comparação: Nacional
 
 #### <a name="UC008"></a> [UC008] Painel de Comparação: Regional
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou o painel de comparação a nível regional.
+
+**Pós-condições**: O sistema exibe um comparativo do Ideb considerando a região selecionada.
+
+**Requisitos atendidos**: H011.
+
+**Fluxo Principal**
+1. O usuário seleciona uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
+2. O sistema exibe a média do Ideb dos Anos Finais para essa região no ano mais recente;
+3. O sistema exibe a média do Ideb dos Anos Iniciais para essa região no ano mais recente;
+4. O sistema exibe o Ideb dos Anos Finais da escola escolhida para o ano mais recente;
+5. O sistema exibe o Ideb dos Anos Iniciais da escola escolhida para o ano mais recente;
+6. O sistema calcula e exibe a diferença entre a média  regional e o Ideb da escola para ambos segmentos; **[FA01]**
+
+
+**Fluxos Alternativos**
+* [FA01] Selecionar outra região
+  1. O usuário seleciona uma nova região;
+  2. O sistema retorna ao passo 2. do Fluxo Principal;
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC010"></a> [UC010] Painel de Comparação: Estadual
 
