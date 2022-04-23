@@ -118,7 +118,19 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 #### <a name="H007"></a> [H007] Painel de Dados: Esforço Docente
 
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ver o esforço docente da minha escola.
+
+**Explicação**: _esse requisitos define um dos dados que deve ser exibido no painel de dados._
+
 #### <a name="H008"></a> [H008] Painel de Dados: Adequação da Formação Docente
+
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ter acesso aos índices de adequação da formação docente na minha escola.
+
+**Explicação**: _esse requisitos define um dos dados que deve ser exibido no painel de dados._
 
 ***
 
@@ -128,13 +140,45 @@ As histórias dessa subseção são relacionadas com as funcionalidades de compa
 
 #### <a name="H009"></a> [H009] Comparação Ideb
 
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ter acesso a um comparativo do Ideb da minha escola com relação à média nacional, regional e outras escolas, para compreender como minha escola está em relação a outras.
+
+**Explicação**: _o objetivo desse requisito é permitir que o gestor compreenda sua escola em termos do Ideb, comparando com diferentes referências (outras escolas, média regional, média nacional)._
+
 #### <a name="H010"></a> [H010] Comparação Ideb: Nacional
+
+**Prioridade**: _Essencial_
+
+> Como **gestor**, eu gostaria de ter acesso a minha nota do Ideb e a média nacional do Ideb no último ano.
+
+**Explicação**: _esse requisito faz parte da comparação com o Ideb._
 
 #### <a name="H011"></a> [H011] Comparação Ideb: Regional
 
+**Prioridade**: _Importante_
+
+> Como **gestor**, eu gostaria de ter acesso a um mapa que mostre a média regional do Ideb, para comparar com o Ideb da minha escola.
+
+**Explicação**: _esse requisito faz parte da comparação com o Ideb._
+
 #### <a name="H017"></a> [H017] Comparação Ideb: Estadual
 
+
+Prioridade: Desejável
+
+> Como **gestor**, eu gostaria de ter acesso a um mapa que mostre a média estadual do Ideb, para comparar com o Ideb da minha escola.
+
+**Explicação**: _esse requisito faz parte da comparação com o Ideb._
+
 #### <a name="H012"></a> [H012] Comparação Ideb: Escolar
+
+
+Prioridade: Essencial
+
+> Como **gestor**, eu gostaria de ter acesso a um ranking que me permita comparar a minha nota do Ideb com a nota do Ideb de outras escolas.
+
+**Explicação**: _esse requisito faz parte da comparação com o Ideb._
 
 ***
 
