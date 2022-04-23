@@ -223,6 +223,26 @@ Os casos de uso dessa subseção são relacionadas com a comparação do Ideb.
 N/A
 
 #### <a name="UC007"></a> [UC007] Painel de Comparação: Nacional
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou o painel de comparação a nível nacional.
+
+**Pós-condições**: O sistema realiza um comparativo do Ideb a nível nacional.
+
+**Requisitos atendidos**: H010.
+
+**Fluxo Principal**
+1. O sistema exibe a média nacional do Ideb dos Anos Finais para o ano mais recente;
+2. O sistema exibe a média nacional do Ideb dos Anos Iniciais para o ano mais recente;
+3. O sistema exibe o Ideb dos Anos Finais da escola escolhida para o ano mais recente;
+4. O sistema exibe o Ideb dos Anos Iniciais da escola escolhida para o ano mais recente;
+5. O sistema calcula e exibe a diferença entre a média nacional e o Ideb da escola para ambos segmentos;
+
+**Fluxos Alternativos**
+N/A
+
+**Fluxos de Exceção**
+N/A
 
 #### <a name="UC008"></a> [UC008] Painel de Comparação: Regional
 **Ator**: Usuário
