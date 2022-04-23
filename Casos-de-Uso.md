@@ -256,6 +256,7 @@ N/A
 **Pré-condições**: O usuário acessou o painel de comparação a nível estadual.
 
 **Pós-condições**: O sistema exibe um comparativo do Ideb considerando o estado selecionado.
+
 **Requisitos atendidos**: H017.
 
 **Fluxo Principal**
@@ -277,6 +278,34 @@ N/A
 N/A
 
 #### <a name="UC009"></a> [UC009] Painel de Comparação: Escolar
+**Ator**: Usuário
+
+**Pré-condições**: O usuário acessou o painel de comparação a nível escolar.
+
+**Pós-condições**: O sistema exibe um comparativo do Ideb considerando a escola selecionada, a escola acessada pelo usuário e os filtros escolhidos (nenhum ou mais de um).
+
+**Requisitos atendidos**: H012.
+
+**Fluxo Principal**
+1. O sistema exibe um ranking das escolas com maiores Ideb para os Anos Iniciais;
+2. O sistema exibe um ranking das escolas com maiores Ideb para os Anos Finais;
+3. O sistema exibe os Ideb da escola escolhida pelo usuário;
+4. O sistema exibe a quantidade de escolas nos rankings;
+5. O sistema exibe a posição da escola do usuário nos respectivos rankings;  **[FA01]**
+
+**Fluxos Alternativos**
+* [FA01] Filtrar Escolas
+  1. O usuário pode escolher alguns filtros (Código INEP, Região, Estado, Município) para determinar quais escolas compõem o ranking; **[FE01]** **[FE02]**
+  2. O sistema retorna ao passo 1. do Fluxo Principal considerando no ranking apenas as escolas que satisfazem os filtros escolhidos e a escola do usuário;
+
+**Fluxos de Exceção**
+* [FE01] Código INEP Inválido
+  1. O sistema informa ao usuário que o código INEP é inválido (um código válido possui 8 caracteres numéricos);
+  2. O sistema retorna ao passo 1. do Fluxo Principal;
+* [FE02] Não existem escolas que satisfazem esses filtros
+  1. O sistema informa ao usuário que não existem escolas que satisfazem os filtros escolhidos;
+  2. O sistema retorna ao passo 1. do Fluxo Principal;
+
 
 ***
 
