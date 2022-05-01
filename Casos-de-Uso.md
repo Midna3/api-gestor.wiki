@@ -33,33 +33,36 @@ Os casos de uso dessa subseção são relacionadas com o acesso ao sistema pelos
 
 **Pós-condições**: Acesso ao sistema garantido com a escola escolhida.
 
-**Requisitos atendidos**: H001, H013—H016.
+**Requisitos atendidos**: H001, H014—H016.
 
 **Fluxo Principal**
 1. O usuário acessa a tela de acesso do sistema. **[FA05]**
 2. [[UC002] Tela de Acesso: Nacional](#UC002); **[FA01] [FA02] [FA05]**
 3. O usuário insere uma identificação da escola (Código INEP ou Nome) e tenta acessar o sistema; **[FA05] [FE01] [FE02] [FE03]**
 4. O sistema abre o painel de dados sobre a escola;
-
 **Fluxos Alternativos**
 * [FA01] Exibir dados Regionais e voltar para os Nacionais
   1. O usuário seleciona uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
   2. [[UC003] Tela de Acesso: Regional](#UC003);
   3. O usuário desmarca a região selecionada;
   4. O sistema retorna ao passo 2. do Fluxo Principal;
+
 * [FA02] Exibir dados Regionais
   1. O usuário seleciona uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
   2. [[UC003] Tela de Acesso: Regional](#UC003);
   3. O sistema retorna ao passo 3. do Fluxo Principal;
+
 * [FA03] Exibir dados Estaduais e voltar para os Nacionais
   1. O usuário seleciona um estado (uma das 27 UFs);
   2. [[UC004] Tela de Acesso: Estadual](#UC004);
   3. O usuário desmarca o estado selecionada;
   4. O sistema retorna ao passo 2. do Fluxo Principal;
+
 * [FA04] Exibir dados Estaduais
   1. O usuário seleciona um estado (uma das 27 UFs);
   2. [[UC004] Tela de Acesso: Estadual](#UC004);
   3. O sistema retorna ao passo 3. do Fluxo Principal;
+
 * [FA05] Fechar a aplicação
   1. O usuário fecha a página da aplicação;
   2. O sistema limpa/descarta as informações inseridas pelo usuário;
@@ -80,7 +83,7 @@ Os casos de uso dessa subseção são relacionadas com o acesso ao sistema pelos
 
 **Pré-condições**: (1) O usuário acessa a tela de acesso; (2) Devem existir dados da educação brasileira disponíveis no sistema.
 
-**Pós-condições**: O sistema exibe dados gerais da educação brasileira a nível nacional.
+**Pós-condições**:  O sistema exibe dados gerais da educação brasileira a nível nacional.
 
 **Requisitos atendidos**: H014.
 
@@ -109,12 +112,12 @@ N/A
 
 **Fluxo Principal**
 1. O usuário selecionou uma região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul);
-2. O sistema exibe a média do Ideb para os diferentes segmentos do Ensino Fundamental para essa região;
-3. O sistema exibe o esforço docente médio para essa região;
-4. O sistema exibe a regularidade docente média para essa região;
-5. O sistema exibe a distorção idade série média para essa região;
-6. O sistema exibe a complexidade de gestão escolar  para essa região;
-7. O sistema exibe a adequação de formação docente para essa região; [FA01]
+2. O sistema exibe a média do Ideb para os diferentes segmentos do _Ensino Fundamental_ para essa região;
+3. O sistema exibe o _esforço docente médio_ para essa região;
+4. O sistema exibe a _regularidade docente média_ para essa região;
+5. O sistema exibe a _distorção idade série média_ para essa região;
+6. O sistema exibe a _complexidade de gestão escolar média_ para essa região;
+7. O sistema exibe a _adequação de formação docente média_ para essa região; [FA01]
 
 **Fluxos Alternativos**
 * [FA01] Selecionar outra região
@@ -135,12 +138,12 @@ N/A
 
 **Fluxo Principal**
 1. O usuário selecionou um estado (uma das 27 UFs);
-2. O sistema exibe a média do Ideb para os diferentes segmentos do Ensino Fundamental para esse estado;
-3. O sistema exibe o esforço docente médio para esse estado;
-4. O sistema exibe a regularidade docente média para esse estado;
-5. O sistema exibe a distorção idade série média para esse estado;
-6. O sistema exibe a complexidade de gestão escolar  para esse estado;
-7. O sistema exibe a adequação de formação docente para esse estado; [FA01]
+2. O sistema exibe a média do Ideb para os diferentes segmentos do _Ensino Fundamental_ para esse estado;
+3. O sistema exibe o _esforço docente médio_ para esse estado;
+4. O sistema exibe a _regularidade docente média_ para esse estado;
+5. O sistema exibe a _distorção idade série média_ para esse estado;
+6. O sistema exibe a _complexidade de gestão escolar média_ para esse estado;
+7. O sistema exibe a _adequação de formação docente média_ para esse estado; [FA01]
 
 
 **Fluxos Alternativos**
@@ -329,4 +332,4 @@ N/A
 
 ***
 
-_Essa página foi revisada pela última vez em 23/04/2022._
+_Essa página foi revisada pela última vez em 01/05/2022._
