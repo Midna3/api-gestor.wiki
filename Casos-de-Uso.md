@@ -167,16 +167,16 @@ Os casos de uso dessa subseção são relacionadas com o Painel de Dados.
 
 **Pós-condições**: Um painel de dados é exibido com informações sobre a escola acessada.
 
-**Requisitos atendidos**: H002—H008.
+**Requisitos atendidos**: H003—H008.
 
 **Fluxo Principal**
 1. O sistema carrega o painel de dados;
 2. O sistema exibe o Ideb dos dois segmentos (se disponíveis) para essa escola no ano mais recente;
-3. O sistema exibe a quantidade de matrículas para esse escola no ano mais recente;
-4. O sistema exibe a quantidade de docentes para esse escola no ano mais recente;
-5. O sistema exibe a complexidade da gestão dessa escola no ano mais recente;
-6. O sistema exibe o esforço docente dessa escola no ano mais recente;
-7. O sistema exibe a adequação da formação docente dessa escola no ano mais recente;
+3. O sistema exibe a _quantidade de matrículas_ para esse escola no ano mais recente;
+4. O sistema exibe a _quantidade de docentes_ para esse escola no ano mais recente;
+5. O sistema exibe a _complexidade da gestão_ dessa escola no ano mais recente;
+6. O sistema exibe o _esforço docente dessa escola_ no ano mais recente;
+7. O sistema exibe a _adequação da formação docente_ dessa escola no ano mais recente;
 
 
 **Fluxos Alternativos**
