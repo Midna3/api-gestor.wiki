@@ -43,12 +43,16 @@ As histórias dessa subseção são relacionadas com o acesso ao sistema pelos u
 
 **Explicação**: _o objetivo desse requisito é permitir que um gestor tenha acesso aos dados específicos da sua escola._
 
-#### <a name="H013"></a> [H013] Tela de Acesso
-**Prioridade**: _Essencial_
+#### <a name="H013"></a> [Épico][H013] Tela de Acesso
+Esse épico contém todas as histórias relativas à tela de acesso do sistema.
 
-> Como **gestor**, eu gostaria de ver dados gerais sobre a educação brasileira ao acessar o sistema, para me manter atualizado sobre a educação brasileira.
+**Descrição em forma de história de usuário**: Como **gestor**, eu gostaria de ver dados gerais sobre a educação brasileira ao acessar o sistema, para me manter atualizado sobre a educação brasileira.
 
-**Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira de forma mais geral._
+**Explicação**: _o objetivo desse requisito é permitir que um gestor possa compreender sobre a educação brasileira de forma mais geral e se manter atualizado sobre os principais indicadores._
+
+**Dados gerais**: As histórias desse épico utilizam o termo dados gerais para se referir ao conjunto dos seguintes indicadores educacionais: (i) esforço docente médio; (ii) regularidade docente média; (iii) distorção idade série média; (iv) complexidade de gestão escolar média; (v) adequação de formação docente média.
+
+**Histórias**: _H014, H015, H016._
 
 #### <a name="H014"></a> [H014] Tela de Acesso: Nacional
 **Prioridade**: _Essencial_
@@ -77,12 +81,14 @@ As histórias dessa subseção são relacionadas com o acesso ao sistema pelos u
 
 As histórias dessa subseção são relacionadas com o Painel Inicial após o acesso ao sistema.
 
-#### <a name="H002"></a> [H002] Painel de Dados
-**Prioridade**: _Essencial_
+#### <a name="H002"></a> [Épico][H002] Painel de Dados
+Esse épico contém todas as histórias relativas ao painel de dados da escola do usuário.
 
-> Como **gestor**, eu gostaria de acessar um painel com os dados mais recentes sobre minha escola, para escolher quais desses dados merecem uma maior atenção.
+**Descrição em forma de história de usuário**: Como **gestor**, eu gostaria de acessar um painel com os dados mais recentes sobre minha escola, para escolher quais desses dados merecem uma maior atenção.
 
 **Explicação**: _o objetivo desse requisito é permitir que o gestor tenha uma visão geral do funcionamento de sua escola logo após acessar o sistema._
+
+**Histórias**: _H003, H004, H005, H006, H007, H008._
 
 #### <a name="H003"></a> [H003] Painel de Dados: Ideb
 
@@ -138,13 +144,15 @@ As histórias dessa subseção são relacionadas com o Painel Inicial após o ac
 
 As histórias dessa subseção são relacionadas com as funcionalidades de comparação do Ideb.
 
-#### <a name="H009"></a> [H009] Comparação Ideb
+#### <a name="H009"></a> [Épico][H009] Comparação Ideb
 
-**Prioridade**: _Essencial_
+Esse épico contém todas as histórias relativas às comparações de Idebs.
 
-> Como **gestor**, eu gostaria de ter acesso a um comparativo do Ideb da minha escola com relação à média nacional, regional e outras escolas, para compreender como minha escola está em relação a outras.
+**Descrição em forma de história de usuário**: Como **gestor**, eu gostaria de ter acesso a um comparativo do Ideb da minha escola com relação à média nacional, regional e outras escolas, para compreender como minha escola está em relação a outras.
 
 **Explicação**: _o objetivo desse requisito é permitir que o gestor compreenda sua escola em termos do Ideb, comparando com diferentes referências (outras escolas, média regional, média nacional)._
+
+**Histórias**: _H010, H011, H012, H017._
 
 #### <a name="H010"></a> [H010] Comparação Ideb: Nacional
 
@@ -182,4 +190,4 @@ Prioridade: Essencial
 
 ***
 
-_Essa página foi revisada pela última vez em 23/04/2022._
+_Essa página foi revisada pela última vez em 01/05/2022._
