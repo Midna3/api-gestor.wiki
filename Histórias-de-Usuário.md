@@ -86,7 +86,7 @@ Esse épico contém todas as histórias relativas ao painel de dados da escola d
 
 **Descrição em forma de história de usuário**: Como **gestor**, eu gostaria de acessar um painel com os dados mais recentes sobre minha escola, para escolher quais desses dados merecem uma maior atenção.
 
-**Explicação**: _o objetivo desse requisito é permitir que o gestor tenha uma visão geral do funcionamento de sua escola logo após acessar o sistema._
+**Explicação**: _o objetivo desse requisito é permitir que o gestor tenha uma visão geral do funcionamento de sua escola logo após acessar o sistema. Os atributos que identificam uma escola são: Nome, Código INEP, Endereço, Telefone._
 
 **Histórias**: _H003, H004, H005, H006, H007, H008._
 
